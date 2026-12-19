@@ -1,0 +1,14 @@
+{
+  "manifest_version": 2,
+  "name": "Zotero Quick Import",
+  "version": "0.1.0",
+  "description": "Imports local CLI batches into Zotero collections.",
+  "applications": {
+    "zotero": {
+      "id": "quick-import@zian.local",
+      "strict_min_version": "10.0",
+      "strict_max_version": "10.0.*",
+      "update_url": "https://example.invalid/zotero-quick-import/updates.json"
+    }
+  }
+}
