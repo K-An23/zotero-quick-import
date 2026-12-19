@@ -2,6 +2,14 @@
 
 从命令行把网页、论文元数据及本地 PDF 批量整理到 Zotero 指定文件夹，适合连接文献检索工具与自动化 Agent。
 
+## 导入效果
+
+在 Zotero 中按指定的多级文件夹自动归档条目，可直接查看文献元数据和 PDF 附件。
+
+![Quick Import 批量导入后的 Zotero 文库](docs/images/imported-library.png)
+
+*截图展示插件在隔离文库中实际导入的五条合成示例。*
+
 ## 工作流程
 
 ```mermaid
